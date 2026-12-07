@@ -18,16 +18,16 @@
     "prodlogs": "node --env-file=.env --import tsx scripts/fetch-prod-usage.ts"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.122",
+    "@ai-sdk/openai": "^4.0.129",
     "@vercel/blob": "^2.9.0",
-    "@vercel/functions": "^3.11.3",
-    "ai": "^7.0.178",
+    "@vercel/functions": "^3.12.1",
+    "ai": "^7.1.0",
     "fflate": "^0.8.3",
-    "octokit": "^5.0.5",
+    "octokit": "^5.0.7",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   },
